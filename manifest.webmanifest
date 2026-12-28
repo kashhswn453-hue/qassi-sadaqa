@@ -1,0 +1,18 @@
+{
+  "name": "صدقة جارية – قصي عبدالله",
+  "short_name": "صدقة قصي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#073f30",
+  "theme_color": "#073f30",
+  "icons": [
+    {
+      "src": "assets/qassi.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
